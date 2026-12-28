@@ -4,7 +4,7 @@ const WERTE = Object.fromEntries('AAPL MSFT NVDA AMZN GOOGL META TSLA AMD AVGO N
 Object.assign(WERTE, { 'GC=F': 'Gold', 'SI=F': 'Silber', 'CL=F': 'Öl', 'BTC-USD': 'Bitcoin', 'ETH-USD': 'Ethereum', 'SOL-USD': 'Solana', 'XRP-USD': 'XRP', 'DOGE-USD': 'Dogecoin', 'EURUSD=X': 'Euro/Dollar' });
 // Deine Regeln (Prozentwerte)
 const R = { schnell: 9, langsam: 21, gewinn: 3, verlust: 1.5, gebuehr: 0.1,
-  einsatz: 150, maxOffen: 5, startGeld: 1000 };
+  einsatz: 150, maxOffen: 100, startGeld: 1000 };
 const PASSWORT = process.env.PASSWORT;
 
 let an = false, geld = R.startGeld, gesehen = 0, fehler = '';
