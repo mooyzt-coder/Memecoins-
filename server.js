@@ -1,9 +1,9 @@
 import http from 'node:http';
 
 // Deine Regeln
-const R = { wartenSek: 0, maxAlterSek: 600, minKaeufe: 1, kaufVerhaeltnis: 0,
-  einsatz: 20, gewinn: 10, verlust: 5, maxHalteMin: 10, maxOffen: 6,
-  gebuehr: 2, startGeld: 100 };
+const R = { wartenSek: 30, maxAlterSek: 600, minKaeufe: 40, kaufVerhaeltnis: 3,
+  einsatz: 100, gewinn: 35, verlust: 20, maxHalteMin: 6, maxOffen: 3,
+  gebuehr: 2, startGeld: 10000 };
 const PASSWORT = process.env.PASSWORT;
 
 let an = false, geld = R.startGeld, zuletztGesehen = 0, fehler = '';
