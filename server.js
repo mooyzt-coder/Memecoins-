@@ -2,7 +2,7 @@ import http from 'node:http';
 
 // Deine Regeln
 const R = { wartenSek: 0, maxAlterSek: 600, minKaeufe: 1, kaufVerhaeltnis: 0,
-  einsatz: 5, gewinn: 10, verlust: 15, maxHalteMin: 10, maxOffen: 6,
+  einsatz: 20, gewinn: 10, verlust: 5, maxHalteMin: 10, maxOffen: 6,
   gebuehr: 2, startGeld: 100 };
 const PASSWORT = process.env.PASSWORT;
 
