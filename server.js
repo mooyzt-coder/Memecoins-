@@ -1,8 +1,8 @@
 import http from 'node:http';
 
 // Deine Regeln
-const R = { wartenSek: 60, maxAlterSek: 600, minKaeufe: 65, kaufVerhaeltnis: 2,
-  einsatz: 10, gewinn: 5, verlust: 15, maxHalteMin: 10, maxOffen: 3,
+const R = { wartenSek: 30, maxAlterSek: 600, minKaeufe: 65, kaufVerhaeltnis: 2,
+  einsatz: 10, gewinn: 2, verlust: 5, maxHalteMin: 10, maxOffen: 100,
   gebuehr: 2, startGeld: 100 };
 const PASSWORT = process.env.PASSWORT;
 
